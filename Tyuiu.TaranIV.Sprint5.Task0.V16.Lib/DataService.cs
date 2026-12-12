@@ -23,7 +23,7 @@ namespace Tyuiu.TaranIV.Sprint5.Task0.V16.Lib
 
             // 4. Записываем текст в файл
             // Используем InvariantCulture, чтобы десятичным разделителем была точка, а не запятая
-            File.WriteAllText(path, result.ToString(CultureInfo.InvariantCulture));
+            File.WriteAllText(path, result.ToString());
 
             // 5. Возвращаем путь к созданному файлу (чтобы тест мог его проверить)
             return path;
