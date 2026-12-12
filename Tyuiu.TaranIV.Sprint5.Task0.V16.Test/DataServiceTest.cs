@@ -9,8 +9,7 @@ namespace Tyuiu.TaranIV.Sprint5.Task0.V16.Test
         [TestMethod]
         public void CheckedExistsFile()
         {
-            string path = @"C:\Users\Иван\source\repos\Tyuiu.TaranIV.Sprint5\Tyuiu.TaranIV.Sprint5.Task0.V16\bin\Debug\net8.0\OutPutFileTask0.txt";
-
+            string path = Path.Combine(@"C:\Users\Иван\source\repos\Tyuiu.TaranIV.Sprint5\Tyuiu.TaranIV.Sprint5.Task0.V16\bin\Debug\net8.0\OutPutFileTask0.txt");
             FileInfo fileinfo = new FileInfo(path);
             bool fileExists = fileinfo.Exists;
             bool wait = true;
