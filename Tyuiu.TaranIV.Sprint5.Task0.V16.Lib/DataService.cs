@@ -1,7 +1,6 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint5;
 
 using System;
-using System.Globalization; // Добавьте это для безопасного перевода чисел в строку
 using System.IO;
 
 namespace Tyuiu.TaranIV.Sprint5.Task0.V16.Lib
