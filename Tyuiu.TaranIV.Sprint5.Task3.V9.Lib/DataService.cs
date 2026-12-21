@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Tyuiu.TaranIV.Sprint5.Task3.V9.Lib
 {
-    public class DataService : ISprint5Task3V5
+    public class DataService : ISprint5Task3V9
     {
         public string SaveToFileTextData(int x)
         {
@@ -19,12 +19,13 @@ namespace Tyuiu.TaranIV.Sprint5.Task3.V9.Lib
 
             result = Math.Round(result, 3);
 
-            using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate), Encoding.UTF8)) 
-            { 
+            using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate), Encoding.UTF8))
+            {
                 writer.Write(BitConverter.GetBytes(result));
             }
 
-                return path;
-        }
+            return path;
+        
+    }
     }
 }
