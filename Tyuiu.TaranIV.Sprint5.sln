@@ -51,6 +51,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.TaranIV.Sprint5.Task5
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tyuiu.TaranIV.Sprint5.Task5.V28.Lib", "Tyuiu.TaranIV.Sprint5.Task5.V28.Lib\Tyuiu.TaranIV.Sprint5.Task5.V28.Lib.csproj", "{F9CCF414-ACBF-4E8B-9529-6C4A74CCD81F}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Task6", "Task6", "{1493A5DD-CB0A-4471-8EA5-95BCDE07BF31}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU

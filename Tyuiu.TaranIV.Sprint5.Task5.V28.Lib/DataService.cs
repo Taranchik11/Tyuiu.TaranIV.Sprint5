@@ -1,4 +1,5 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint5;
+using System.Globalization;
 
 namespace Tyuiu.TaranIV.Sprint5.Task5.V28.Lib
 {
@@ -7,14 +8,16 @@ namespace Tyuiu.TaranIV.Sprint5.Task5.V28.Lib
         public double LoadFromDataFile(string path)
         {
             double factorial = 1;
-            int min = int.MaxValue;
+            double min = double.MaxValue;
 
             using (StreamReader reader = new StreamReader(path))
             {
                 string? line;
                 while ((line = reader.ReadLine()) != null)
                 {
-                    if (int.TryParse(line, out int number))
+                    if (double.TryParse(line.Replace(',', '.'),
+                        NumberStyles.Float, CultureInfo.InvariantCulture,
+                        out double number))
                     {
                         if (number > 0 && number % 5 == 0 && number < min)
                         {
@@ -24,7 +27,7 @@ namespace Tyuiu.TaranIV.Sprint5.Task5.V28.Lib
                 }
             }
 
-            if (min == int.MaxValue)
+            if (min == double.MaxValue)
             {
                 return 0;
             }
