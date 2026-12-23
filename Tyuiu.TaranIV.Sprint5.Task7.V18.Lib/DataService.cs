@@ -11,8 +11,7 @@ namespace Tyuiu.TaranIV.Sprint5.Task7.V18.Lib
     {
         public string LoadDataAndSave(string path)
         {
-            string pathSaveFile = Path.Combine(@"C:\DataSprint5", "OutPutDataFileTask7V18.txt");
-
+            string pathSaveFile = Path.Combine(Path.GetTempPath(), "OutPutDataFileTask7V18.txt");
 
             FileInfo fileInfo = new FileInfo(pathSaveFile);
             bool fileExists = fileInfo.Exists;
